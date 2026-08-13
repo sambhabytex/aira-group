@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 150">
+<rect width="640" height="150" fill="#F7F8FC"/>
+<g transform="translate(20 25)"><g fill="none" stroke-linecap="round" stroke-width="7">
+<path stroke="#0B0E2E" d="M34 10H10V34"/>
+<path stroke="#0B0E2E" d="M66 10H90V34"/>
+<path stroke="#0B0E2E" d="M10 66V90H34"/>
+<path stroke="#0B0E2E" d="M90 66V90H66"/>
+</g><path fill="#0B0E2E" d="M29 74L50 26L71 74H60.2L56 63.5H44L39.8 74H29ZM47.2 55H52.8L50 47.5L47.2 55Z"/></g>
+<text x="142" y="78" font-family="Space Grotesk,Arial,sans-serif" font-size="50" font-weight="700" letter-spacing="2" fill="#0B0E2E">AIRA</text>
+<text x="145" y="108" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="6" fill="#5B6075">GROUP</text>
+</svg>
